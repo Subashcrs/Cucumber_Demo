@@ -1,0 +1,87 @@
+2025-09-29 07:43:14,270 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 07:43:14,372 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 07:43:15,182 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 07:43:15,961 [main] INFO nopCommerence - ****started login****
+2025-09-29 07:43:19,738 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 07:43:22,413 [main] INFO nopCommerence - ****Providing customer information****
+2025-09-29 07:43:23,899 [main] INFO nopCommerence - ****saving customer data****
+2025-09-29 07:43:27,356 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 07:43:27,361 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 07:43:28,170 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 07:43:28,807 [main] INFO nopCommerence - ****started login****
+2025-09-29 07:43:31,209 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 07:43:33,170 [main] INFO nopCommerence - ****searching customer by email****
+2025-09-29 07:51:48,762 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 07:51:48,870 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 07:51:49,629 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 07:51:50,396 [main] INFO nopCommerence - ****started login****
+2025-09-29 07:51:53,744 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 07:51:56,551 [main] INFO nopCommerence - ****Providing customer information****
+2025-09-29 07:51:58,163 [main] INFO nopCommerence - ****saving customer data****
+2025-09-29 07:52:00,673 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 07:52:00,677 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 07:52:01,408 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 07:52:02,066 [main] INFO nopCommerence - ****started login****
+2025-09-29 07:52:04,985 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 07:52:06,817 [main] INFO nopCommerence - ****searching customer by email****
+2025-09-29 08:00:33,830 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:00:33,937 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:00:34,710 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:00:35,399 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:00:39,421 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 08:00:41,408 [main] INFO nopCommerence - ****Providing customer information****
+2025-09-29 08:00:43,197 [main] INFO nopCommerence - ****saving customer data****
+2025-09-29 08:00:45,473 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:00:45,476 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:00:46,167 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:00:46,791 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:00:49,648 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 08:00:51,523 [main] INFO nopCommerence - ****searching customer by email****
+2025-09-29 08:37:39,690 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:37:39,731 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:37:40,377 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:37:40,959 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:37:43,612 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 08:37:46,248 [main] INFO nopCommerence - ****Providing customer information****
+2025-09-29 08:37:46,919 [main] INFO nopCommerence - ****saving customer data****
+2025-09-29 08:37:48,912 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:37:48,914 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:37:49,527 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:37:50,077 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:37:52,200 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 08:37:53,989 [main] INFO nopCommerence - ****searching customer by email****
+2025-09-29 08:43:11,856 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:43:11,890 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:43:12,616 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:43:13,188 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:43:19,560 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:43:19,563 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:43:20,242 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:43:20,833 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:43:23,096 [main] INFO nopCommerence - ****Adding customer****
+2025-09-29 08:43:24,915 [main] INFO nopCommerence - ****Providing customer information****
+2025-09-29 08:43:26,021 [main] INFO nopCommerence - ****saving customer data****
+2025-09-29 08:48:48,421 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:48:48,459 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:48:49,151 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:48:49,732 [main] INFO nopCommerence - ****started login****
+2025-09-29 08:48:51,548 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-09-29 08:48:51,550 [main] INFO nopCommerence - ****Opening url****
+2025-09-29 08:48:52,177 [main] INFO nopCommerence - ****Providing Login information****
+2025-09-29 08:48:52,762 [main] INFO nopCommerence - ****started login****
+2025-10-02 18:44:50,999 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-10-02 18:44:51,080 [main] INFO nopCommerence - ****Opening url****
+2025-10-02 18:44:52,280 [main] INFO nopCommerence - ****Providing Login information****
+2025-10-02 18:44:53,071 [main] INFO nopCommerence - ****started login****
+2025-10-02 18:45:01,376 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-10-02 18:45:01,381 [main] INFO nopCommerence - ****Opening url****
+2025-10-02 18:45:01,968 [main] INFO nopCommerence - ****Providing Login information****
+2025-10-02 18:45:02,857 [main] INFO nopCommerence - ****started login****
+2025-10-02 18:46:13,251 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-10-02 18:46:13,330 [main] INFO nopCommerence - ****Opening url****
+2025-10-02 18:46:14,151 [main] INFO nopCommerence - ****Providing Login information****
+2025-10-02 18:46:14,845 [main] INFO nopCommerence - ****started login****
+2025-10-02 18:46:22,020 [main] INFO nopCommerence - ****Launching chrome browser****
+2025-10-02 18:46:22,026 [main] INFO nopCommerence - ****Opening url****
+2025-10-02 18:46:22,836 [main] INFO nopCommerence - ****Providing Login information****
+2025-10-02 18:46:23,499 [main] INFO nopCommerence - ****started login****
